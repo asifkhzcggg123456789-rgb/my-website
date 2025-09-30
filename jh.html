@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asif — Personal Site</title>
+  <meta name="description" content="Asif की personal website — demo with HTML, CSS & JavaScript" />
+
+  <style>
+    /* Reset */
+    * {box-sizing: border-box; margin: 0; padding: 0;}
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg,#0f1724 0%, #071023 100%);
+      color: #e6eef8;
+      line-height:1.5;
+    }
+    .container {max-width:1100px; margin:0 auto; padding:20px;}
+
+    header {display:flex; justify-content:space-between; align-items:center; margin-bottom:15px;}
+    .logo {font-size:22px; font-weight:bold; color:#00ffd5;}
+
+    nav ul {list-style:none; display:flex; gap:15px;}
+    nav a {color:#cfe9ff; text-decoration:none; font-weight:600;}
+    nav a:hover {color:#00ffd5;}
+
+    /* Marquee */
+    marquee {
+      font-size: 20px;
+      color: #00ffd5;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    /* Hero */
+    .hero {text-align:center; margin-top:20px;}
+    .hero h1 {font-size:34px; margin-bottom:8px;}
+    .hero p {color:#cfe9ff;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="logo">Asif</div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Marquee with your name -->
+    <marquee behavior="scroll" direction="left">✨ Welcome to Asif's Website ✨</marquee>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <h1>नमस्ते! मैं Asif</h1>
+      <p>यह एक demo वेबसाइट है जिसमें HTML, CSS और JavaScript का उपयोग किया गया है।</p>
+    </section>
+  </div>
+</body>
+</html>
